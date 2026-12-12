@@ -130,7 +130,7 @@ export default function Ordenes() {
         <IonFab slot="fixed" vertical="bottom" horizontal="end">
           <IonFabButton
             color="secondary"
-            onClick={() => historia.push('/ordenes/nueva')}
+            onClick={() => historia.push('/orden-nueva')}
           >
             <IonIcon icon={add} />
           </IonFabButton>
