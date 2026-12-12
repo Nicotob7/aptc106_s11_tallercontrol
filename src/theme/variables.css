@@ -67,3 +67,10 @@
   font-size: 14px;
   padding: 32px 16px;
 }
+
+/* La etiqueta de estado dentro de la cabecera de una tarjeta se estira a
+   todo el ancho si no se la alinea, porque la cabecera es un contenedor
+   flexible en columna. */
+ion-card-header ion-badge {
+  align-self: flex-start;
+}
