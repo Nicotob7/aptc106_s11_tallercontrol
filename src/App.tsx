@@ -50,7 +50,9 @@ export default function App() {
           <IonTabs>
             <IonRouterOutlet>
               <Route path="/ordenes" component={Ordenes} exact />
-              <Route path="/ordenes/nueva" component={Formulario} exact />
+              {/* La ruta del formulario va fuera de /ordenes para que el
+                  parametro :folio del detalle no la capture. */}
+              <Route path="/orden-nueva" component={Formulario} exact />
               <Route path="/ordenes/:folio" component={Detalle} exact />
               <Route path="/vehiculos" component={Vehiculos} exact />
               <Route path="/clientes" component={Clientes} exact />
