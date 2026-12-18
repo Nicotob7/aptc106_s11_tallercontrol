@@ -11,7 +11,16 @@ Tobar Gonzalez.
 
 ## Aplicacion desplegada
 
-https://nicotob7.github.io/aptc106_s11_tallercontrol/
+La misma rama se publica en dos servicios a la vez:
+
+| Servicio | Direccion | Entrega |
+|----------|-----------|---------|
+| GitHub Pages | https://nicotob7.github.io/aptc106_s11_tallercontrol/ | Semana 11, Sumativa 4 |
+| Netlify | https://aptc106-s11-tallercontrol.netlify.app/ | Semana 12, Examen |
+
+La diferencia entre ambos es solo la ruta base de los archivos, que se lee de
+la variable de entorno `VITE_BASE`. Si no viene, queda el valor de GitHub
+Pages; Netlify la define en `/` desde `netlify.toml`.
 
 Credenciales de demostracion: `jefetaller` / `taller2026`. Tambien existe un
 acceso sin conexion, en modo de solo lectura, para revisar el prototipo sin
@@ -48,6 +57,7 @@ brecha:
 │   └── paginas/            Las siete vistas de la aplicacion
 ├── docs/                   Salida de la compilacion, publicada en Pages
 ├── capacitor.config.ts     Configuracion de Capacitor
+├── netlify.toml            Configuracion del despliegue en Netlify
 ├── vite.config.ts          Configuracion de la compilacion
 ├── COMPILAR.bat            Instala dependencias y compila, en Windows
 └── VISTA_PREVIA.bat        Levanta la vista previa local
